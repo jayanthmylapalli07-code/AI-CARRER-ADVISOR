@@ -1,0 +1,29 @@
+USER: I am a first-year engineering student. How should I plan my career?
+AI: General Career Advice:
+- Explore different fields
+- Learn in small steps
+- Build mini-projects
+- Improve communication skills
+----------------------------------------
+USER: Is cloud computing good for beginners?
+AI: Cloud Beginner Path:
+- Understand virtualization and networking basics
+- Learn AWS console navigation
+- Deploy a basic server on EC2
+----------------------------------------
+USER: How do I start learning AI?
+AI: AI/ML Starter Guide:
+- Learn Python basics
+- Study core math concepts
+- Explore ML algorithms (linear regression, k-means)
+- Build small notebooks using Scikit-learn
+----------------------------------------
+USER: I want to become a software developer. What steps should I follow?
+AI: Software Developer Path:
+- Pick one language (Python/Java)
+- Practice DSA basics
+- Learn Git and version control
+...
+- Learn in small steps
+- Build mini-projects
+- Improve communication skills
